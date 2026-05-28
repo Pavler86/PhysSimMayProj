@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <script src="electric-field.js" defer></script>
+    </head>
+    <body>
+        <a class="back-link" href="index.html">&larr; All simulations</a>
+
+        <h1>Electric Field Simulation</h1>
+
+        <div class="simulation">
+            <div class="controls">
+                <div class="inputgroup">
+                    <h3>Charge of particle 1: q1 [µC]</h3>
+                    <input type="range" id="q1" min="-10" max="10" step="0.1" value="1">
+                    <output for="q1" id="q1-value">1</output>
+                    <button type="button" id="q1-reset">Reset</button>
+                </div>
+
+                <div class="inputgroup">
+                    <h3>Charge of particle 2: q2 [µC]</h3>
+                    <input type="range" id="q2" min="-10" max="10" step="0.1" value="1">
+                    <output for="q2" id="q2-value">1</output>
+                    <button type="button" id="q2-reset">Reset</button>
+                </div>
+
+                <div class="inputgroup">
+                    <button type="button" id="position-reset">Reset particle positions</button>
+                </div>
+
+                <div class="outputgroup">
+                    <h3> Force on each particle (N)</h3>
+                    <p id="force-value" class="force-box"> 0</p>
+                    <p>Force = kq<sub>1</sub>q<sub>2</sub>/r<sup>2</sup></p>
+                    <p>k = 8.854 x 10<sup>9</sup> N*m<sup>2</sup>/C<sup>2</sup></p>
+                    <h3>Distance between particles: r (cm)</h3>
+                    <p id="distance-value">0 cm</p>
+                    <p>x distance: <span id="distance-x">0</span> cm</p>
+                    <p>y distance: <span id="distance-y">0</span> cm</p>
+                </div>
+            </div>
+
+            <canvas id="canvas" width="600" height="400"></canvas>
+
+            <div class="canvas-options">
+                <label>
+                    <input type="checkbox" id="show-arrows" checked>
+                    Show force arrows
+                </label>
+                <label>
+                    <input type="checkbox" id="show-field-lines" checked>
+                    Show Electric Field Lines
+                </label>
+            </div>
+        </div>
+
+        <a href="https://en.wikipedia.org/wiki/Electric_field">Wikipedia Article Explanation</a>
+        <br>
+        <a href="http://hyperphysics.phy-astr.gsu.edu/hbase/electric/elefie.html">Hyperphysics Explanation</a>
+    </body>
+</html>

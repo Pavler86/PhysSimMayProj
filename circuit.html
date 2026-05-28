@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <script src="circuit.js" defer></script>
+    </head>
+    <body>
+        <a class="back-link" href="index.html">&larr; All simulations</a>
+
+        <h1>Circuit Simulation</h1>
+
+        <div class="simulation">
+            <div class="controls">
+                <section class="controls-section">
+                    <h3>Resistor circuit</h3>
+                    <div class="control-group">
+                        <label for="battery-voltage">Battery voltage: <span id="battery-voltage-value">1</span> V</label>
+                        <input type="range" id="battery-voltage" min="1" max="20" step="1" value="1">
+                        <button id="battery-voltage-reset" type="button">Reset</button>
+                    </div>
+                    <div class="control-group">
+                        <label for="resistance">Resistance: <span id="resistance-value">1</span> mΩ</label>
+                        <input type="range" id="resistance" min="1" max="20" step="1" value="1">
+                        <button id="resistance-reset" type="button">Reset</button>
+                    </div>
+                    <div class="control-group">
+                        <span>Current = Voltage / Resistance = <span id="current-value">1.00</span> A</span>
+                    </div>
+                </section>
+
+                <section class="controls-section">
+                    <h3>Capacitor circuit</h3>
+                    <div class="control-group">
+                        <label for="cap-voltage">Battery voltage: <span id="cap-voltage-value">1</span> V</label>
+                        <input type="range" id="cap-voltage" min="1" max="20" step="1" value="1">
+                        <button id="cap-voltage-reset" type="button">Reset</button>
+                    </div>
+                    <div class="control-group">
+                        <label for="cap-resistance">Resistance: <span id="cap-resistance-value">1</span> mΩ</label>
+                        <input type="range" id="cap-resistance" min="1" max="20" step="1" value="1">
+                        <button id="cap-resistance-reset" type="button">Reset</button>
+                    </div>
+                    <div class="control-group">
+                        <label for="cap-capacitance">Capacitance: <span id="cap-capacitance-value">1</span> mF</label>
+                        <input type="range" id="cap-capacitance" min="0" max="5" step="1" value="2">
+                        <button id="cap-capacitance-reset" type="button">Reset</button>
+                    </div>
+                </section>
+            </div>
+
+            <div class="canvas-group">
+                <figure class="canvas-figure">
+                    <figcaption>Resistor Only</figcaption>
+                    <canvas id="canvas-resistor" width="600" height="400"></canvas>
+                </figure>
+
+                <figure class="canvas-figure">
+                    <figcaption>Capacitor</figcaption>
+                    <canvas id="canvas-capacitor" width="600" height="400"></canvas>
+                </figure>
+
+                <figure class="canvas-figure">
+                    <figcaption>Create Own Resistor Circuit</figcaption>
+                    <canvas id="canvas-custom" width="600" height="400"></canvas>
+                </figure>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <script src="circular-motion.js" defer></script>
+    </head>
+    <body>
+        <a class="back-link" href="index.html">&larr; All simulations</a>
+
+        <h1>Circular Motion Simulation</h1>
+
+        <div class="simulation">
+            <div class="controls">
+                <div class="control-group">
+                    <label for="magnetic-field">Magnetic Field B [T]</label>
+                    <input type="range" id="magnetic-field" min="-20" max="20" step="0.1" value="1">
+                    <output for="magnetic-field" id="magnetic-field-value">1</output>
+                    <button type="button" id="magnetic-field-reset">Reset</button>
+                </div>
+
+                <div class="control-group">
+                    <label for="charge">Particle Charge q [mC]</label>
+                    <input type="range" id="charge" min="-10" max="10" step="0.1" value="1">
+                    <output for="charge" id="charge-value">1</output>
+                    <button type="button" id="charge-reset">Reset</button>
+                </div>
+
+                <div class="control-group">
+                    <label for="velocity">Particle Velocity v [cm/s]</label>
+                    <input type="range" id="velocity" min="0" max="20" step="0.1" value="0">
+                    <output for="velocity" id="velocity-value">0</output>
+                    <button type="button" id="velocity-reset">Reset</button>
+                </div>
+
+                <div class="control-group">
+                    <button type="button" id="start-stop">Start simulation</button>
+                    <button type="button" id="position-reset">Reset particle position</button>
+                </div>
+            </div>
+
+            <canvas id="canvas" width="1000" height="650"></canvas>
+        </div>
+    </body>
+</html>
